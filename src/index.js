@@ -1,3 +1,6 @@
+import http from "http";
+http.createServer((req, res) => res.end("Bot Online")).listen(process.env.PORT || 3000);
+
 /*
  * Se você clicou aqui é porque provavelmente já usou um bot de "case" e com um "index.js" de 20 mil linhas...
  * Eu sei, eu entendo você!
